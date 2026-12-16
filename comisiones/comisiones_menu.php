@@ -104,6 +104,18 @@
                         </a>
                     </li>
                 <?php endif; ?>
+                  <?php if (in_array($paisSession, ['PA', 'CR'])): ?>
+                    <li class="nav-item active">
+                        <a <?php if ($active == "cumplimiento_ma") {
+                            echo 'class="nav-link active"';
+                        } else {
+                            echo 'class="nav-link"';
+                        } ?>
+                            href="plantilla_cumplimiento_ma.php">
+                            Cumplimiento MA
+                        </a>
+                    </li>
+                <?php endif; ?>
                 <?php if (in_array($paisSession, ['GT', 'HN', 'SV'])): ?>
                     <li class="nav-item active">
                         <a <?php if ($active == "tpc") {
